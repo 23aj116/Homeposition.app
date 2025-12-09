@@ -1,0 +1,4 @@
+# Pythonのコンパイル済みファイルや仮想環境はGit管理から除外
+__pycache__/
+*.pyc
+venv/
